@@ -119,6 +119,6 @@ This project demonstrates basic MLOps practices through:
 
 ## 👤 Author
 
-**Aksh Maity**
+**Anuska Maity**
 
 GitHub: https://github.com/Aksh-dev-code
