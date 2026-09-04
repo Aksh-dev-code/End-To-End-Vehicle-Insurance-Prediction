@@ -1,3 +1,4 @@
+crashCourse.txt
 mongodb.ipynb
 artifact
 credantial.txt
@@ -20,6 +21,7 @@ eggs/
 lib/
 lib64/
 parts/
+crashCourse.txt
 sdist/
 var/
 wheels/
